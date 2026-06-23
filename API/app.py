@@ -10,8 +10,21 @@ def get_familia():
     rows = ["Amin", "Marce", "Miranda"]
     return rows
 
+
 @app.get("/superheroesDC")
 def get_superheroes():
     rows = ["Superman", "Batman", "Flash", "Linterna Verde", "Mujer maravilla", "Aquaman", "Shazam", "Cyborg"]
+    return rows
+
+
+@app.get("/superheroesMarvel")
+def get_superheroes_marvel():
+    rows = ["Spider-Man", "Iron Man", "Thor", "Hulk", "Black Widow", "Doctor Strange", "Black Panther", "Captain America"]
+    return rows
+
+
+@app.get("/cursosPlatzi")
+def get_cursos_platzi():
+    rows = ["Python para principiantes", "Desarrollo web con Flask", "Machine Learning con Python"]
     return rows
 
